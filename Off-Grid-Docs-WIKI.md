@@ -24,13 +24,40 @@ Stats (Early Stages)
 * Contributor Access (Once in BETA)
 * TBD
 
-### **HOW TO DEPLOY:**
-You have two options: Docker or LAMP or really any webserver that supports PHP
-
-Docker version: `docker-compose up --build`
-
-LAMP Version: After cloning the REPO, copy the files from the LAMP Version - NON Docker folder to your website. Make sure you configure all your PHP settings correctly. (More on this later)
 
 # THANK YOU for checking out Off Grid Docs! I hope it helps you too!
 
 # Never required but always appreciated: https://buymeacoffee.com/elevateyourskills
+
+LAMP (Linux) Web Version Info:
+The Linux Standalone version (Works on Raspberry PI's, NVIDIA Jetsons, Linux Mint, etc.) is in the "LAMP Version - NON-Docker" folder.
+Some modification MIGHT be needed once you load into your standard LAMP setup.
+There is NO Hybrid Database yet.
+To test, check code, run locally with no Internet.
+
+=======================================
+## Steps to Deploy the Application Using Docker
+Ensure Docker and Docker Compose are Installed:
+Make sure that Docker and Docker Compose are installed on the user's machine. Users can download and install Docker from Docker's official website.
+https://www.docker.com/
+
+Create Necessary Files:
+Ensure that the provided Dockerfile and docker-compose.yaml are placed in the root directory of your project.
+
+Run the Docker Compose Command:
+Users can deploy the application by navigating to the root directory of your project and running the following command:
+
+`docker-compose up --build`
+
+This command will:
+
+Build the Docker image from the Dockerfile.
+Start the Docker container and map port 80 of the container to port 8081 on the host machine.
+
+## Steps to Deploy the Application Locally (LAMP Web Server - Linux Based)
+LAMP Version: After cloning the REPO, copy the files from the LAMP Version - NON Docker folder to your website. Make sure you configure all your PHP settings correctly. (More on this later)
+
+Will provide AP setup and commands to host this so others in your group/family can access the webserver.
+
+## Steps to Deploy the Application Locally (Windows Web Server - Windows Based)
+TBD

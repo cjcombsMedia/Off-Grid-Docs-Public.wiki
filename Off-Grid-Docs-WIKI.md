@@ -35,7 +35,7 @@ Some modification MIGHT be needed once you load into your standard LAMP setup.
 There is NO Hybrid Database yet.
 To test, check code, run locally with no Internet.
 
-=======================================
+===============================================================================
 ## Steps to Deploy the Application Using Docker
 Ensure Docker and Docker Compose are Installed:
 Make sure that Docker and Docker Compose are installed on the user's machine. Users can download and install Docker from Docker's official website.
@@ -54,10 +54,12 @@ This command will:
 Build the Docker image from the Dockerfile.
 Start the Docker container and map port 80 of the container to port 8081 on the host machine.
 
+===============================================================================
 ## Steps to Deploy the Application Locally (LAMP Web Server - Linux Based)
 LAMP Version: After cloning the REPO, copy the files from the LAMP Version - NON Docker folder to your website. Make sure you configure all your PHP settings correctly. (More on this later)
 
 Will provide AP setup and commands to host this so others in your group/family can access the webserver.
 
+===============================================================================
 ## Steps to Deploy the Application Locally (Windows Web Server - Windows Based)
 TBD
